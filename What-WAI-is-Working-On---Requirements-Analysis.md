@@ -1,0 +1,38 @@
+## Purpose/Goals/Objectives
+
+* Entice people to contribute to current work (including existing participants in other areas and potential new W3C Members)
+* Help avoid unnecessary duplication of work within W3C and outside of W3C
+* Garner support for the work from W3C Members, potential funders, and others
+* Provide an easy "landing page" for outreach about our current work
+
+## Example Use Cases
+
+* I'm an [entrepreneur|graduate student] about to embark on a big project. In doing background research, I find that some of what I planned to do is already being done at W3C. I communicate with those involved at W3C so that my work is complementary to W3C work, and not overlapping.
+* I've been wanting to contribute to W3C WAI work for a while, but I hadn't yet found where my skills and interests would fit well. With this page, I can see what's going on and connect with specific projects that are a good fit!
+* I'm an accessibility specialist and I would like to get involved in WAI work. I would like to get my company to join W3C. I use this information to put together a "case" for membership, pulling the things from this list that they would like to participate in.
+
+## Notes and Open Issues
+
+* Organize it from user/reader perspective, not by WG-TF-CG structure.
+* Consider how this related to current [News](https://www.w3.org/WAI/#news-teaser-title). Most likely this would be more interesting to more people than what we're currently doing with News.
+  * Perhaps this should replace News to ease maintenance burden? Con: Need News Archive.
+* Would be good to also update [Participating in WAI](https://www.w3.org/WAI/about/participating/)
+
+### Notification of Updates
+How to support this use case: "I want to keep up-to-date on this stuff. I want to get a notification when this page is updated, and know which info was updated."
+It needs to be low-bandwidth for updaters &mdash; ideally something automatic.
+Ideas:
+* Changelog at bottom of page with links to GitHub diff of updates? Con: A bit tedious for updater.
+* Send e-mail to WAI Announcements list when it's updated. Con: Manual process. If updated often, too much clutter on that mailing list.
+* Add last updated to each section? Con: Maybe unnecessary clutter. And still doesn't notify them.
+* They subscribe to GitHub notifications. Con: They'd get clutter of draft updates being refined.
+* ... [add yours here] ...
+
+Or, maybe this is not high priority for now?
+
+## Maintenance
+Should be fairly easy to be fairly lightweight.
+* Anyone can submit an update, ideally via GitHub Pull Request. Or, ask someone in their group to submit the update.
+* Updates will be reviewed by relevant Chair, Facilitator, and/or W3C Staff.
+* We'll remind Chairs and Facilitators regularly to check that it is updated, via WAI-CC meeting or e-mail.
+* Shawn (or other WAI Staff) will schedule time to publish updates regularly, at least once/week. 
