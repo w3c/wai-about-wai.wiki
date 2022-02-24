@@ -20,7 +20,13 @@ _EOWG and others: Please add your input on anything below to [Issue 128](https:/
 * Organize it from user/reader perspective, not by WG-TF-CG structure.
 * Consider how this related to current [News](https://www.w3.org/WAI/#news-teaser-title). Most likely this would be more interesting to more people than what we're currently doing with News.
   * Perhaps this should replace News to ease maintenance burden? Con: Need News Archive.
-* Would be good to also update [Participating in WAI](https://www.w3.org/WAI/about/participating/) ([some user scenarios](https://github.com/w3c/wai-about-wai/issues/81)00
+* Would be good to also update [Participating in WAI](https://www.w3.org/WAI/about/participating/) ([some user scenarios](https://github.com/w3c/wai-about-wai/issues/81)
+
+### What's In and What's Out ?
+This could get really long, which decreases it's usefulness. What should we not include, in order to keep it shorter? Ideas:
+* Not include information that is not needed for goals and scenarios above. For example, not list some redesign work.
+* Include just enough to entice interest, then provide link for more info.
+* ... [other ideas?](https://github.com/w3c/wai-about-wai/issues/128)...
 
 ### Notification of Updates
 How to support this use case: "I want to keep up-to-date on this stuff. I want to get a notification when this page is updated, and know which info was updated."
@@ -30,7 +36,7 @@ Ideas:
 * Send e-mail to WAI Announcements list when it's updated. Con: Manual process. If updated often, too much clutter on that mailing list.
 * Add last updated to each section? Con: Maybe unnecessary clutter. And still doesn't notify them.
 * They subscribe to GitHub notifications. Con: They'd get clutter of draft updates being refined.
-* ... [add yours here] ...
+* ... [other ideas?](https://github.com/w3c/wai-about-wai/issues/128)...
 
 Or, maybe this is not high priority for now?
 
