@@ -1,4 +1,7 @@
 # What WAI is Working On &mdash; Requirements Analysis
+
+_EOWG and others: Please add your input on anything below to [Issue 128](https://github.com/w3c/wai-about-wai/issues/128), and ideas on the title to [title ideas 127](https://github.com/w3c/wai-about-wai/issues/127)._
+
 ## Purpose/Goals/Objectives
 
 * Entice people to contribute to current work (including existing participants in other areas and potential new W3C Members)
@@ -6,7 +9,7 @@
 * Garner support for the work from W3C Members, potential funders, and others
 * Provide an easy "landing page" for outreach about our current work
 
-## Example Use Cases
+## User Scenarios
 
 * I'm an [entrepreneur|graduate student] about to embark on a big project. In doing background research, I find that some of what I planned to do is already being done at W3C. I communicate with those involved at W3C so that my work is complementary to W3C work, and not overlapping.
 * I've been wanting to contribute to W3C WAI work for a while, but I hadn't yet found where my skills and interests would fit well. With this page, I can see what's going on and connect with specific projects that are a good fit!
@@ -17,7 +20,7 @@
 * Organize it from user/reader perspective, not by WG-TF-CG structure.
 * Consider how this related to current [News](https://www.w3.org/WAI/#news-teaser-title). Most likely this would be more interesting to more people than what we're currently doing with News.
   * Perhaps this should replace News to ease maintenance burden? Con: Need News Archive.
-* Would be good to also update [Participating in WAI](https://www.w3.org/WAI/about/participating/)
+* Would be good to also update [Participating in WAI](https://www.w3.org/WAI/about/participating/) ([some user scenarios](https://github.com/w3c/wai-about-wai/issues/81)00
 
 ### Notification of Updates
 How to support this use case: "I want to keep up-to-date on this stuff. I want to get a notification when this page is updated, and know which info was updated."
