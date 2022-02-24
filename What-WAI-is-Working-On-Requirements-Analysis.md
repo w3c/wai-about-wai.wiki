@@ -13,7 +13,7 @@ _EOWG and others: Please add your input on anything below to [Issue 128](https:/
 
 * I'm an [entrepreneur|graduate student] about to embark on a big project. In doing background research, I find that some of what I planned to do is already being done at W3C. I communicate with those involved at W3C so that my work is complementary to W3C work, and not overlapping.
 * I've been wanting to contribute to W3C WAI work for a while, but I hadn't yet found where my skills and interests would fit well. With this page, I can see what's going on and connect with specific projects that are a good fit!
-* I'm an accessibility specialist and I would like to get involved in WAI work. I would like to get my company to join W3C. I use this information to put together a "case" for membership, pulling the things from this list that they would like to participate in.
+* I'm an accessibility specialist and I would like to my company to join W3C so I can more directly participate in Working Groups. I use this information to put together a "case" for membership, pulling the things from this list that they would like to participate in.
 
 ## Notes and Open Issues
 
