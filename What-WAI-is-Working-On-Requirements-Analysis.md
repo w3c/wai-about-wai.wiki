@@ -1,4 +1,4 @@
-# What WAI is Working On &mdash; Requirements Analysis
+# Requirements Analysis for What WAI is Working On
 
 _EOWG and others: Please add your input on anything below to [Issue 128](https://github.com/w3c/wai-about-wai/issues/128), and ideas on the title to [title ideas 127](https://github.com/w3c/wai-about-wai/issues/127)._
 
