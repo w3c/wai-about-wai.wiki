@@ -35,4 +35,5 @@ Should be fairly easy to be fairly lightweight.
 * Anyone can submit an update, ideally via GitHub Pull Request. Or, ask someone in their group to submit the update.
 * Updates will be reviewed by relevant Chair, Facilitator, and/or W3C Staff.
 * We'll remind Chairs and Facilitators regularly to check that it is updated, via WAI-CC meeting or e-mail.
-* Shawn (or other WAI Staff) will schedule time to publish updates regularly, at least once/week. 
+* Shawn (or other WAI Staff) will schedule time to publish updates regularly, at least once/week.
+
