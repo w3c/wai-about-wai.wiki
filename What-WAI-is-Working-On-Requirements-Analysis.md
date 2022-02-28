@@ -1,6 +1,6 @@
 # Requirements Analysis for What WAI is Working On
 
-_Please add your input on anything below to [Issue 128](https://github.com/w3c/wai-about-wai/issues/128), and ideas on the title to [title ideas 127](https://github.com/w3c/wai-about-wai/issues/127)._
+_Please put your input on this requirements analysis in [Issue 128](https://github.com/w3c/wai-about-wai/issues/128), put ideas on the title to [title ideas 127](https://github.com/w3c/wai-about-wai/issues/127), and put comments on the draft in [Issue 129](https://github.com/w3c/wai-about-wai/issues/129) or a [new issue](https://github.com/w3c/wai-about-wai/issues/129). Thanks!_
 
 On this page:
 * [Deadline and Draft](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#deadline-and-draft)
