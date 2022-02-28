@@ -16,7 +16,7 @@ On this page:
 
 We'd like to have a decent version of this ready by CSUN, which means **by 11 March**. We might not announce it until we polish it more later.
 
-**An [early rough draft](https://deploy-preview-126--wai-about-wai.netlify.app/about/new-work/) is available**, and is being edited continually, so refresh frequently. Put comments on the draft in [Issue 129](https://github.com/w3c/wai-about-wai/issues/129) or a new one assigned to @shawna-slh
+**An [early rough draft](https://deploy-preview-126--wai-about-wai.netlify.app/about/new-work/) is available**, and is being edited continually, so refresh frequently. Put comments on the draft in [Issue 129](https://github.com/w3c/wai-about-wai/issues/129) or a [new issue](https://github.com/w3c/wai-about-wai/issues/129) assigned to @shawna-slh
 
 ## Purpose/Goals/Objectives
 
