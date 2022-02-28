@@ -3,6 +3,7 @@
 _Please add your input on anything below to [Issue 128](https://github.com/w3c/wai-about-wai/issues/128), and ideas on the title to [title ideas 127](https://github.com/w3c/wai-about-wai/issues/127)._
 
 On this page:
+* [Deadline](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#deadline)
 * [Purpose/Goals/Objectives](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#purposegoalsobjectives)
 * [User Scenarios](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#user-scenarios)
 * [Notes and Open Issues](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#notes-and-open-issues)
@@ -10,6 +11,10 @@ On this page:
 * [Maintenance](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#maintenance)
 * [Notification of Updates](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#notification-of-updates)
 <hr>
+
+## Deadline
+
+We'd like to have a decent version of this ready by CSUN, which means by 11 March. We might not announce it until we polish it more later.
 
 ## Purpose/Goals/Objectives
 
