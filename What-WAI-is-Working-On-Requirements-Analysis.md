@@ -3,7 +3,7 @@
 _Please add your input on anything below to [Issue 128](https://github.com/w3c/wai-about-wai/issues/128), and ideas on the title to [title ideas 127](https://github.com/w3c/wai-about-wai/issues/127)._
 
 On this page:
-* [Deadline](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#deadline)
+* [Deadline](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#deadline-and-draft)
 * [Purpose/Goals/Objectives](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#purposegoalsobjectives)
 * [User Scenarios](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#user-scenarios)
 * [Notes and Open Issues](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#notes-and-open-issues)
@@ -12,9 +12,11 @@ On this page:
 * [Notification of Updates](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#notification-of-updates)
 <hr>
 
-## Deadline
+## Deadline and Draft
 
 We'd like to have a decent version of this ready by CSUN, which means by 11 March. We might not announce it until we polish it more later.
+
+**An [early rough draft](https://deploy-preview-126--wai-about-wai.netlify.app/about/new-work/) is available**, and is being edited continually, so refresh frequently. Put comments on the draft in [Issue 129](https://github.com/w3c/wai-about-wai/issues/129) or a new one assigned to shawna-slh
 
 ## Purpose/Goals/Objectives
 
