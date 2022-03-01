@@ -27,10 +27,11 @@ We'd like to have a decent version of this ready by CSUN, which means **by 11 Ma
 
 ## User Scenarios
 
-* I'm an [entrepreneur|graduate student] about to embark on a big project. In doing background research, I find that some of what I planned to do is already being done at W3C. I communicate with those involved at W3C so that my work is complementary to W3C work, and not overlapping.
 * I've been wanting to contribute to W3C WAI work for a while, but I hadn't yet found where my skills and interests would fit well. With this page, I can see what's going on and connect with specific projects that are a good fit!
-* I work as an accessibility specialist in a large company. I would like to know what specifications and additional resources are being created so I can follow that work and share them with my colleagues when they are published.
 * I'm an accessibility specialist and I would like to my company to join W3C so I can more directly participate in Working Groups. I use this information to put together a "case" for membership, pulling the things from this list that they would like to participate in.
+* I work as an accessibility specialist in a large company. I would like to know what specifications and additional resources are being created so I can follow that work and share them with my colleagues when they are published.
+* I'm an [entrepreneur|graduate student] about to embark on a big project. In doing background research, I find that some of what I planned to do is already being done at W3C. I communicate with those involved at W3C so that my work is complementary to W3C work, and not overlapping.
+
 
 ## Notes and Open Issues
 
