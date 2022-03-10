@@ -32,15 +32,17 @@ Secondary:
 Primary:
 * I'm an accessibility specialist and I would like to my company to join W3C so I can more directly participate in Working Groups. I use this information to put together a "case" for membership, pulling the things from this list that they would like to participate in.
 * I've been wanting to contribute to W3C WAI work for a while, but I hadn't yet found where my skills and interests would fit well. With this page, I can see what's going on and connect with specific projects that are a good fit!
+
+Secondary:
 * I'm an [entrepreneur|graduate student] about to embark on a big project. In doing background research, I find that some of what I planned to do is already being done at W3C. I communicate with those involved at W3C so that my work is complementary to W3C work, and not overlapping.
 
-Possible secondary target scenario:
-* I work as an accessibility specialist in a large company. I would like to know what specifications and additional resources are being created so I can follow that work and share them with my colleagues when they are published.
+Related scenario:
+* I work as an accessibility specialist in a large company. I would like to know what specifications and additional resources are being created so I can follow that work and share them with my colleagues when they are published.<br>_[Note: We are not directly addressing this scenario because we are not listing all current work -- it would just be too long!]_
 
 ## Notes and Open Issues
 
 * Organize it from user/reader perspective, not by WG-TF-CG structure.
-* Consider how this related to current [News](https://www.w3.org/WAI/#news-teaser-title). Most likely this would be more interesting to more people than what we're currently doing with News.
+* Consider how this relates to current [News](https://www.w3.org/WAI/#news-teaser-title). Most likely this would be more interesting to more people than what we're currently doing with News.
   * Perhaps this should replace News to ease maintenance burden? Con: Need News Archive.
 * Consider push newsletter sent to WAI-Announce list.
 * Would be good to also update [Participating in WAI](https://www.w3.org/WAI/about/participating/) ([some user scenarios](https://github.com/w3c/wai-about-wai/issues/81)) _(some done, more needed)_
