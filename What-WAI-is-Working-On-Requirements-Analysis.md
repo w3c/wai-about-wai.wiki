@@ -16,22 +16,26 @@ On this page:
 
 We'd like to have a decent version of this ready by CSUN, which means **by 11 March**. We might not announce it until we polish it more later.
 
-**A draft of [Accessibility Work at W3C](https://deploy-preview-126--wai-about-wai.netlify.app/about/new-work/) is available**, and is being edited continually, so refresh frequently. Put comments on the draft in [Issue 129](https://github.com/w3c/wai-about-wai/issues/129) or a [new issue](https://github.com/w3c/wai-about-wai/issues/129) assigned to @shawna-slh
+**A draft of [Accessibility Work at W3C](https://deploy-preview-126--wai-about-wai.netlify.app/about/new-work/) is available**, and is being edited continually, so refresh frequently. Put comments on the draft in [Issue 129](https://github.com/w3c/wai-about-wai/issues/129) or a [new issue](https://github.com/w3c/wai-about-wai/issues/129) assigned to @shawna-slh, or submit a pull request on [this file](https://github.com/w3c/wai-about-wai/blob/new-work-ideas-1/_about/new-work.md).
 
 ## Purpose/Goals/Objectives
 
+Primary:
 * Entice people to contribute to current accessibility work at W3C (including existing participants in other areas and potential new W3C Members)
 * Help avoid unnecessary duplication of work within W3C and outside of W3C
 * Garner support for the work from W3C Members, potential funders, and others
+
+Secondary:
 * Provide an easy "landing page" for outreach about our current work
 
 ## User Scenarios
-
-* I've been wanting to contribute to W3C WAI work for a while, but I hadn't yet found where my skills and interests would fit well. With this page, I can see what's going on and connect with specific projects that are a good fit!
+Primary:
 * I'm an accessibility specialist and I would like to my company to join W3C so I can more directly participate in Working Groups. I use this information to put together a "case" for membership, pulling the things from this list that they would like to participate in.
-* I work as an accessibility specialist in a large company. I would like to know what specifications and additional resources are being created so I can follow that work and share them with my colleagues when they are published.
+* I've been wanting to contribute to W3C WAI work for a while, but I hadn't yet found where my skills and interests would fit well. With this page, I can see what's going on and connect with specific projects that are a good fit!
 * I'm an [entrepreneur|graduate student] about to embark on a big project. In doing background research, I find that some of what I planned to do is already being done at W3C. I communicate with those involved at W3C so that my work is complementary to W3C work, and not overlapping.
 
+Possible secondary target scenario:
+* I work as an accessibility specialist in a large company. I would like to know what specifications and additional resources are being created so I can follow that work and share them with my colleagues when they are published.
 
 ## Notes and Open Issues
 
@@ -39,11 +43,11 @@ We'd like to have a decent version of this ready by CSUN, which means **by 11 Ma
 * Consider how this related to current [News](https://www.w3.org/WAI/#news-teaser-title). Most likely this would be more interesting to more people than what we're currently doing with News.
   * Perhaps this should replace News to ease maintenance burden? Con: Need News Archive.
 * Consider push newsletter sent to WAI-Announce list.
-* Would be good to also update [Participating in WAI](https://www.w3.org/WAI/about/participating/) ([some user scenarios](https://github.com/w3c/wai-about-wai/issues/81))
+* Would be good to also update [Participating in WAI](https://www.w3.org/WAI/about/participating/) ([some user scenarios](https://github.com/w3c/wai-about-wai/issues/81)) _(some done, more needed)_
 
 ### Scope
 * Generally, all accessibility-related work at W3C, including things not directly under "WAI umbrella" like EPUB accessibility and timed text.
-* What about work in Community Groups? Some we might want to include, yet too much would get too much.
+* What about work in Community Groups? Some active work we might want to include, yet much would get too long.
 
 **What's In and What's Out?** This could get really long, which decreases it's usefulness. What should we not include, in order to keep it shorter? Ideas:
 * Not include information that is not needed for goals and scenarios above. For example, not list some redesign work.
