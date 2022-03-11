@@ -24,6 +24,9 @@ Primary:
 Secondary:
 * Provide an easy "landing page" for outreach about our current work
 
+Tertiary:
+* Encourage people to explore all the different WAI resources, find helpful stuff, and share it widely! (that is, share links on social media, Slack, etc.)
+
 ## User Scenarios
 Primary:
 * I'm an accessibility specialist and I would like to my company to join W3C so I can more directly participate in Working Groups. I use this information to put together a "case" for membership, pulling the things from this list that they would like to participate in.
