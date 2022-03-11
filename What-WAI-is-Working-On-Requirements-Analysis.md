@@ -2,6 +2,8 @@
 
 _Please put your input on this requirements analysis in [Issue 128](https://github.com/w3c/wai-about-wai/issues/128), put ideas on the title to [title ideas 127](https://github.com/w3c/wai-about-wai/issues/127), and put comments on the draft in [Issue 129](https://github.com/w3c/wai-about-wai/issues/129) or a [new issue](https://github.com/w3c/wai-about-wai/issues/129). Thanks!_
 
+**Related info in wiki: [What We're Working On page -- what is not included right now and why](https://github.com/w3c/wai-about-wai/wiki/What-We're-Working-On-page----what-is-not-included-right-now-and-why)**
+
 On this page:
 * [Deadline and Draft](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#deadline-and-draft)
 * [Purpose/Goals/Objectives](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#purposegoalsobjectives)
@@ -11,12 +13,6 @@ On this page:
 * [Maintenance](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#maintenance)
 * [Notification of Updates](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#notification-of-updates)
 <hr>
-
-## Deadline and Draft
-
-We'd like to have a decent version of this ready by CSUN, which means **by 11 March**. We might not announce it until we polish it more later.
-
-**A draft of [Accessibility Work at W3C](https://deploy-preview-126--wai-about-wai.netlify.app/about/new-work/) is available**, and is being edited continually, so refresh frequently. Put comments on the draft in [Issue 129](https://github.com/w3c/wai-about-wai/issues/129) or a [new issue](https://github.com/w3c/wai-about-wai/issues/129) assigned to @shawna-slh, or submit a pull request on [this file](https://github.com/w3c/wai-about-wai/blob/new-work-ideas-1/_about/new-work.md).
 
 ## Purpose/Goals/Objectives
 
