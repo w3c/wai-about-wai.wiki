@@ -3,7 +3,6 @@
 **Related info in wiki: [What We're Working On page -- what is not included right now and why](https://github.com/w3c/wai-about-wai/wiki/What-We're-Working-On-page----what-is-not-included-right-now-and-why)**
 
 On this page:
-* [Deadline and Draft](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#deadline-and-draft)
 * [Purpose/Goals/Objectives](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#purposegoalsobjectives)
 * [User Scenarios](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#user-scenarios)
 * [Notes and Open Issues](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#notes-and-open-issues)
