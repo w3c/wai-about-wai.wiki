@@ -1,6 +1,6 @@
 # Requirements Analysis for What WAI is Working On
 
-**Related info in wiki: [What We're Working On page -- what is not included right now and why](https://github.com/w3c/wai-about-wai/wiki/What-We're-Working-On-page----what-is-not-included-right-now-and-why)**
+**_Note:_ [What We're Working On - Accessibility Activities and Publications](https://www.w3.org/WAI/update/) is not comprehensive nor Working Group focused. A primary purpose is to entice people to contribute to current accessibility work.**
 
 On this page:
 * [Purpose/Goals/Objectives](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#purposegoalsobjectives)
@@ -51,6 +51,7 @@ Related scenario:
 * Not include information that is not needed for goals and scenarios above. For example, not list some redesign work.
 * Include just enough to entice interest, then provide link for more info.
 * ... [other ideas?](https://github.com/w3c/wai-about-wai/issues/128)...
+[What We're Working On page -- **what is not included right now and why**](https://github.com/w3c/wai-about-wai/wiki/What-We're-Working-On-page----what-is-not-included-right-now-and-why)
 
 ## Maintenance
 Should be fairly easy to be fairly lightweight.
@@ -67,10 +68,8 @@ _Note: If primary delivery is newsletter, maybe moot point?_
 How to support this use case: "I want to keep up-to-date on this stuff. I want to get a notification when this page is updated, and know which info was updated."
 It needs to be low-bandwidth for updaters &mdash; ideally something automatic.
 Ideas:
-* Changelog at bottom of page with links to GitHub diff of updates? Con: A bit tedious for updater.
-* Send e-mail to WAI Announcements list when it's updated. Con: Manual process. If updated often, too much clutter on that mailing list.
+* [doing this one for now] Changelog at bottom of page with links to GitHub diff of updates? Con: A bit tedious for updater.
+* [will send e-mail when significant updates] Send e-mail to WAI Announcements list when it's updated. Con: Manual process. If updated often, too much clutter on that mailing list.
 * Add last updated to each section? Con: Maybe unnecessary clutter. And still doesn't notify them.
 * They subscribe to GitHub notifications. Con: They'd get clutter of draft updates being refined.
 * ... [other ideas?](https://github.com/w3c/wai-about-wai/issues/128)...
-
-**Or, maybe this is not high priority for now?**
