@@ -1,6 +1,6 @@
 # Requirements Analysis for What WAI is Working On
 
-**_Note:_ [What We're Working On - Accessibility Activities and Publications](https://www.w3.org/WAI/update/) is not comprehensive nor Working Group focused. A primary purpose is to entice people to contribute to current accessibility work.**
+_**Important summary:**_ A primary purpose of [What We're Working On - Accessibility Activities and Publications](https://www.w3.org/WAI/update/) is to entice people to contribute to current accessibility work. It is not comprehensive nor Working Group focused.
 
 On this page:
 * [Purpose/Goals/Objectives](https://github.com/w3c/wai-about-wai/wiki/What-WAI-is-Working-On-Requirements-Analysis#purposegoalsobjectives)
